@@ -1,0 +1,22 @@
+# Web server and ASGI server
+fastapi
+uvicorn[standard]
+
+# LangChain core and specific integrations
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-chroma
+langchain-google-genai
+langchain-text-splitters
+
+# Vector database for Chroma
+chromadb
+
+# PDF document loading
+pypdf
+
+# Environment variable management
+python-dotenv
+python-multipart
