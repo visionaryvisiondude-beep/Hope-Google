@@ -9,7 +9,7 @@ st.title("Hope: Your Mental Health Assistant")
 st.markdown("A safe space to talk, powered by AI. I am here to listen and help you find resources. **I am not a doctor.**")
 
 # Define the backend API endpoint
-BACKEND_URL = "http://localhost:8000/api/v1/chat"
+BACKEND_URL = "https://hope-google-1.onrender.com/api/v1/chat"
 
 # --- Session Management ---
 
@@ -96,4 +96,5 @@ if prompt := st.chat_input("Share what's on your mind..."):
             except requests.exceptions.HTTPError as http_err:
                 st.error(f"HTTP error occurred: {http_err} - {response.text}")
             except Exception as e:
+
                 st.error(f"An unexpected error occurred: {e}")
